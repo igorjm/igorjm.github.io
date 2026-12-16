@@ -1,10 +1,10 @@
 {
   "date": "2026-12-16",
-  "createdAt": "2026-12-16T04:39:26.325Z",
+  "createdAt": "2026-12-16T19:46:26.067Z",
   "dryRun": true,
   "tweets": [
     {
-      "text": "been adding streaming responses to brewra this week. tiny change, app feels 3x more alive. funny how much perceived speed matters more than actual speed.",
+      "text": "been adding streaming responses to brewra this week. tiny change but the app feels completely different. waiting for a full response was killing the vibe.",
       "type": "original",
       "language": "en",
       "quoteTweetId": null,
@@ -19,7 +19,7 @@
       "mediaId": null
     },
     {
-      "text": "yeah. i hit this constantly on mealplan ai — clerk + stripe wired up in a day, then two weeks figuring out what the app actually needs to do",
+      "text": "yeah. i hit this exact thing on mealplan ai — users churned before the response finished loading. streaming fixed retention more than any feature i shipped that month.",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
@@ -34,7 +34,7 @@
       "mediaId": null
     },
     {
-      "text": "cog-jackpot tá em 30+ usuários. app interno, nada sofisticado. nextjs + vercel, as pessoas usam todo dia. às vezes simples é suficiente.",
+      "text": "cog-jackpot tá em 30+ usuários agora. app interno, nada sofisticado. nextjs + vercel, as pessoas usam todo dia. às vezes simples é o produto.",
       "type": "project",
       "language": "pt-BR",
       "quoteTweetId": null,
@@ -49,7 +49,7 @@
       "mediaId": null
     },
     {
-      "text": "same. context window ficou enorme mas o problema ainda é saber o que jogar nele. mais espaço não resolve curadoria",
+      "text": "same. context window ficou enorme mas o modelo ainda esquece o que importa dentro de uma sessão longa. tamanho e qualidade de atenção são coisas diferentes.",
       "type": "quote_take",
       "language": "pt-BR",
       "quoteTweetId": null,
