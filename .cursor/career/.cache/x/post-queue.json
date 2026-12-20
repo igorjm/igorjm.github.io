@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-19",
-  "createdAt": "2026-12-19T15:21:12.248Z",
+  "date": "2026-12-20",
+  "createdAt": "2026-12-20T15:32:49.305Z",
   "dryRun": true,
   "tweets": [
     {
-      "text": "been adding streaming responses to brewra this week. tiny change, app feels 10x more alive. funny how much perceived speed matters more than actual speed.",
+      "text": "been adding streaming responses to brewra this week. tiny change but the app feels completely different. waiting for a full response vs watching it think — not the same product.",
       "type": "original",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-19T11:00:00.000Z",
+      "scheduledAt": "2026-12-20T11:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -19,13 +19,13 @@
       "mediaId": null
     },
     {
-      "text": "yeah. i hit this constantly on mealplan ai — clerk just works until it doesn't, then you're reading source code at midnight",
+      "text": "yeah. i hit this on mealplan ai — users churned before the good part loaded. streaming fixed retention more than any copy change i made.",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-19T15:00:00.000Z",
+      "scheduledAt": "2026-12-20T15:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -34,13 +34,13 @@
       "mediaId": null
     },
     {
-      "text": "cog-jackpot tá em 30+ usuários agora. app interno, nada sofisticado. nextjs + vercel + pessoas reais usando todo dia. às vezes simples é o suficiente.",
+      "text": "cog-jackpot tá em 30+ usuários. começou como um poolzinho interno, nextjs + vercel, sem frescura. às vezes o projeto mais simples é o que as pessoas realmente usam.",
       "type": "project",
       "language": "pt-BR",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-19T20:00:00.000Z",
+      "scheduledAt": "2026-12-20T20:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -49,13 +49,13 @@
       "mediaId": null
     },
     {
-      "text": "same. i keep a local markdown file just to remember why i didn't use the obvious approach. models write the what fine. the why is gone in 10 min",
+      "text": "same. context window ficou enorme mas eu ainda quebro em chunks pequenos por hábito. preciso repensar isso no brewra tbm.",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-19T23:00:00.000Z",
+      "scheduledAt": "2026-12-20T23:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
