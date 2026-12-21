@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-20",
-  "createdAt": "2026-12-20T15:32:49.305Z",
+  "date": "2026-12-21",
+  "createdAt": "2026-12-21T19:40:12.196Z",
   "dryRun": true,
   "tweets": [
     {
-      "text": "been adding streaming responses to brewra this week. tiny change but the app feels completely different. waiting for a full response vs watching it think — not the same product.",
+      "text": "been adding streaming responses to brewra this week. tiny change but the app feels 10x more alive. funny how much perceived speed matters more than actual speed.",
       "type": "original",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-20T11:00:00.000Z",
+      "scheduledAt": "2026-12-21T11:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -19,13 +19,13 @@
       "mediaId": null
     },
     {
-      "text": "yeah. i hit this on mealplan ai — users churned before the good part loaded. streaming fixed retention more than any copy change i made.",
+      "text": "yeah. i hit this with mealplan ai — users churn before the feature even loads, not because the feature is bad",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-20T15:00:00.000Z",
+      "scheduledAt": "2026-12-21T15:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -34,13 +34,13 @@
       "mediaId": null
     },
     {
-      "text": "cog-jackpot tá em 30+ usuários. começou como um poolzinho interno, nextjs + vercel, sem frescura. às vezes o projeto mais simples é o que as pessoas realmente usam.",
+      "text": "cog-jackpot tá em 30+ usuários. app interno, nada fancy. mas é a primeira vez que fiz algo que pessoas usam todo dia sem eu pedir. diferente de side project pra portfólio.",
       "type": "project",
       "language": "pt-BR",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-20T20:00:00.000Z",
+      "scheduledAt": "2026-12-21T20:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -49,13 +49,13 @@
       "mediaId": null
     },
     {
-      "text": "same. context window ficou enorme mas eu ainda quebro em chunks pequenos por hábito. preciso repensar isso no brewra tbm.",
+      "text": "same. troquei de modelo 3x no brewra esse mês. não por benchmark — porque um prompt quebrou em prod e fui testar alternativa às 23h",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-20T23:00:00.000Z",
+      "scheduledAt": "2026-12-21T23:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
