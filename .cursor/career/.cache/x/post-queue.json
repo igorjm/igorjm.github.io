@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-21",
-  "createdAt": "2026-12-21T19:40:12.196Z",
+  "date": "2026-12-22",
+  "createdAt": "2026-12-22T17:23:00.459Z",
   "dryRun": true,
   "tweets": [
     {
-      "text": "been adding streaming responses to brewra this week. tiny change but the app feels 10x more alive. funny how much perceived speed matters more than actual speed.",
+      "text": "been adding streaming to brewra this week. tiny change, app feels 3x faster. perception > reality but also perception is reality when users are waiting",
       "type": "original",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-21T11:00:00.000Z",
+      "scheduledAt": "2026-12-22T11:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -19,13 +19,13 @@
       "mediaId": null
     },
     {
-      "text": "yeah. i hit this with mealplan ai — users churn before the feature even loads, not because the feature is bad",
+      "text": "yeah. everyone has copilot or cursor now. almost nobody changed how they actually work. same jira tickets, same review process, new sidebar.",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-21T15:00:00.000Z",
+      "scheduledAt": "2026-12-22T15:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -34,13 +34,13 @@
       "mediaId": null
     },
     {
-      "text": "cog-jackpot tá em 30+ usuários. app interno, nada fancy. mas é a primeira vez que fiz algo que pessoas usam todo dia sem eu pedir. diferente de side project pra portfólio.",
+      "text": "cog-jackpot tá em 30+ usuários. app interno, nada fancy. mas ver pessoas usando todo dia é diferente de qualquer side project que ficou no deploy e sumiu",
       "type": "project",
       "language": "pt-BR",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-21T20:00:00.000Z",
+      "scheduledAt": "2026-12-22T20:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -49,13 +49,13 @@
       "mediaId": null
     },
     {
-      "text": "same. troquei de modelo 3x no brewra esse mês. não por benchmark — porque um prompt quebrou em prod e fui testar alternativa às 23h",
+      "text": "same. i keep a notes file of why i didn't take the obvious approach. models can read the commit. they weren't there for the 20 min i spent rejecting the other three options",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-21T23:00:00.000Z",
+      "scheduledAt": "2026-12-22T23:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
