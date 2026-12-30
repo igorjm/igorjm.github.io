@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-29",
-  "createdAt": "2026-12-29T17:42:43.024Z",
+  "date": "2026-12-30",
+  "createdAt": "2026-12-30T17:27:11.321Z",
   "dryRun": true,
   "tweets": [
     {
-      "text": "been adding streaming to brewra this week. tiny ux change but waiting for a full response vs watching it type feels like a different app entirely.",
+      "text": "been adding streaming to brewra this week. tiny ux thing but waiting for a full response to appear feels broken now. users notice instantly.",
       "type": "original",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-29T11:00:00.000Z",
+      "scheduledAt": "2026-12-30T11:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -19,13 +19,13 @@
       "mediaId": null
     },
     {
-      "text": "yeah this. claude writes the what fine. the why — why i didn't use the obvious approach — that's gone in 10 min and no context window saves it",
+      "text": "yeah. i hit this on mealplan ai — clerk + stripe wired up in a day, then spent two weeks on the actual product logic. the scaffolding is solved. the thinking isn't.",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-29T15:00:00.000Z",
+      "scheduledAt": "2026-12-30T15:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -34,13 +34,13 @@
       "mediaId": null
     },
     {
-      "text": "mealplan ai tá me ensinando mais sobre retenção do que qualquer curso. usuário cria plano, some. a feature que faz ele voltar ainda não achei.",
+      "text": "cog-jackpot tá em 30+ usuários. app interno, nada sofisticado. nextjs + vercel, as pessoas usam todo dia. às vezes simples é o produto.",
       "type": "project",
       "language": "pt-BR",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-29T20:00:00.000Z",
+      "scheduledAt": "2026-12-30T20:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -49,13 +49,13 @@
       "mediaId": null
     },
     {
-      "text": "same. every new model drop i check if my brewra prompts still behave. half the time something subtle breaks and i have no eval to catch it fast.",
+      "text": "same. my brewra eval set is 40 examples and one prompt change breaks something different every time. evals feel like the work nobody wants to do until prod regresses.",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-29T23:00:00.000Z",
+      "scheduledAt": "2026-12-30T23:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
