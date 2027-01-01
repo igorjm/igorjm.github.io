@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-31",
-  "createdAt": "2026-12-31T17:41:52.426Z",
+  "date": "2027-01-01",
+  "createdAt": "2027-01-01T17:56:17.269Z",
   "dryRun": true,
   "tweets": [
     {
-      "text": "been adding streaming to brewra this week. tiny ux change, feels like a completely different app. users notice when the response just... appears vs trickles in.",
+      "text": "been adding streaming to brewra this week. tiny ux change but waiting for a full response vs watching it type feels like a different app entirely.",
       "type": "original",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-31T11:00:00.000Z",
+      "scheduledAt": "2027-01-01T11:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -19,13 +19,13 @@
       "mediaId": null
     },
     {
-      "text": "yeah. i hit this on mealplan ai — clerk just works until it doesn't, then you're reading source code at midnight",
+      "text": "yeah. i hit this on mealplan ai — clerk makes auth fast but you still have to think about what 'logged in' actually means for your product. the thinking doesn't compress.",
       "type": "quote_take",
       "language": "en",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-31T15:00:00.000Z",
+      "scheduledAt": "2027-01-01T15:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -34,13 +34,13 @@
       "mediaId": null
     },
     {
-      "text": "cog-jackpot tá em 30+ usuários. app interno, nada fancy. mas ver colega de trabalho abrindo todo dia é diferente de qualquer side project que ficou no vercel acumulando poeira.",
+      "text": "cog-jackpot tá em 30+ usuários. app interno de bolão, nada sofisticado. nextjs + vercel, galera usando todo dia. às vezes simples funciona.",
       "type": "project",
       "language": "pt-BR",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-31T20:00:00.000Z",
+      "scheduledAt": "2027-01-01T20:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
@@ -49,13 +49,13 @@
       "mediaId": null
     },
     {
-      "text": "same. context window ficou enorme mas eu ainda quebro em chunks pequenos por hábito. acho que o problema era eu o tempo todo",
+      "text": "same. benchmarks subiram de novo, meu eval set do brewra ainda tem 40 exemplos e um prompt ruim derruba tudo em prod",
       "type": "quote_take",
       "language": "pt-BR",
       "quoteTweetId": null,
       "retweetTweetId": null,
       "sourceInspiration": null,
-      "scheduledAt": "2026-12-31T23:00:00.000Z",
+      "scheduledAt": "2027-01-01T23:00:00.000Z",
       "posted": false,
       "imageStrategy": "none",
       "imageSource": null,
